@@ -1,0 +1,8 @@
+opencv-python-headless
+mediapipe
+numpy
+opencv-python
+
+transformers
+torch
+torchvision
